@@ -46,7 +46,7 @@
             "Module::Build::Pluggable" : "0.11",
             "Pod::Markdown" : "0",
             "parent" : "0",
-            "perl" : "5.010001"
+            "perl" : "5.024"
          }
       },
       "test" : {

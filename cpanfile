@@ -1,4 +1,4 @@
-requires 'perl', '5.010001';
+requires 'perl', '5.024';
 requires 'parent';
 requires 'Class::Accessor::Lite';
 requires 'Module::Build::Pluggable', '0.11';
