@@ -1,4 +1,3 @@
-.travis.yml
 Build.PL
 Changes
 lib/Module/Build/Pluggable/ReadmeMarkdownFromPod.pm
