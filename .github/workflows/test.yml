@@ -20,9 +20,4 @@ jobs:
         with:
           perl-version: latest
       - run: cpanm -nq --installdeps .
-      # Test::Module::Build::Pluggable (from Module-Build-Pluggable 0.10)
-      # calls `do 'Build.PL'`, which needs '.' in @INC on Perl 5.26+.
-      # Drop this once a fixed Module-Build-Pluggable is on CPAN.
       - run: prove -lrv t
-        env:
-          PERL_USE_UNSAFE_INC: 1
