@@ -68,7 +68,7 @@
          "web" : "https://github.com/tokuhirom/Module-Build-Pluggable-ReadmeMarkdownFromPod"
       }
    },
-   "version" : "0.04",
+   "version" : "0.05",
    "x_contributors" : [
       "Claude <noreply@anthropic.com>",
       "Tokuhiro Matsuno <tokuhirom@gmail.com>"
